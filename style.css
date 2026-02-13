@@ -1,0 +1,61 @@
+ /* NOT: Bu CSS sadece temel yerleşimi sağlar.
+   Göreviniz: Renkler, fontlar, gölgeler ve buton tasarımları ekleyerek
+   bu uygulamayı modern ve şık hale getirmektir. */
+
+body {
+    font-family: sans-serif; /* Fontu değiştirin */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.app-container {
+    background-color: white;
+    width: 400px;
+    padding: 20px;
+    border: 1px solid #ccc; /* Bu border'ı kaldırıp shadow ekleyin */
+    text-align: center;
+}
+
+.screen {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Butonlar çok çirkin, lütfen düzeltin! */
+.btn {
+    padding: 10px;
+    cursor: pointer;
+    border: 1px solid black;
+    border-radius: 25px;
+}
+
+#options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+     border-radius: 25px;
+}
+
+.option-btn:before {
+    border-radius: 25px !important;
+}
+
+/* Şıklar için stil (JS ile oluşturulacak butonlar) */
+.option-btn {
+    padding: 10px;
+    text-align: left;
+    cursor: pointer;
+  	background-color:	#FFAB00;
+    border: 2px solid 	#FFE0B2;
+    border-radius: 25px;
+}
+
